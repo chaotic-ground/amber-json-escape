@@ -27,3 +27,7 @@ import {
   id       = "amber-json-escape"
   to       = module.repo.github_repository_vulnerability_alerts.this[each.value]
 }
+import {
+  id = "amber-json-escape:30169047"
+  to = module.repo.github_repository_ruleset.default
+}

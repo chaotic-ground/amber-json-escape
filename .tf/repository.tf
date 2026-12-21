@@ -2,9 +2,10 @@ module "repo" {
   source = "git::https://github.com/chaotic-ground/terraform-github-chaotic-repository?ref=v1.0.0"
 
   name        = "amber-json-escape"
-  description = ""
+  description = "JSON string escaping for Amber"
   required_checks = [
     "actionlint",
+    "amber",
     "no-long-comments",
     "repository-only",
     "rumdl",

@@ -20,12 +20,31 @@ main {
 }
 ```
 
-| Function | Returns |
-| --- | --- |
-| `json_string(text)` | `text` as a JSON string literal, quotes included |
-| `has_control(text)` | Whether `text` contains a control character |
-
 Use at your own risk.
+
+## Functions
+
+This list is generated from the doc comments by `scripts/docs.sh`, which runs `amber docs`.
+
+<!-- docs start -->
+
+### `has_control`
+
+```ab
+pub fun has_control(text: Text): Bool
+```
+
+Tells whether `text` contains a control character.
+
+### `json_string`
+
+```ab
+pub fun json_string(text: Text): Text
+```
+
+Returns `text` as a JSON string literal, quotes included.
+
+<!-- docs end -->
 
 ## License
 
